@@ -10,13 +10,13 @@
    Remove all and add the below lines.
 <pre>
 <code>
-&ltdiv id="container"&gt
-  &ltapp-sidebar&gt&lt/app-sidebar&gt
+&lt;div id=&quot;container&quot;&gt;
+  &lt;app-sidebar&gt;&lt;/app-sidebar&gt;
 
-  &ltdiv id="content"&gt
-    &ltrouter-outlet&gt&lt/router-outlet&gt
-  &lt/div&gt
-&lt/div&gt
+  &lt;div id=&quot;content&quot;&gt;
+    &lt;router-outlet&gt;&lt;/router-outlet&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
 </code>
 </pre>
 
@@ -24,20 +24,20 @@
 
 <pre>
 <code>
-&ltnav&gt
-  &ltul&gt
-    &ltli&gt
-      &lta routerLink=""&gt
-        &lti class="material-icons"&gtsupervised_user_circle&lt/i&gt
-      &lt/a&gt
-    &lt/li&gt
-    &ltli&gt
-        &lta routerLink="posts"&gt
-          &lti class="material-icons"&gtmessage&lt/i&gt
-        &lt/a&gt
-      &lt/li&gt
-  &lt/ul&gt
-&lt/nav&gt
+&lt;nav&gt;
+  &lt;ul&gt;
+    &lt;li&gt;
+      &lt;a routerLink=&quot;&quot;&gt;
+        &lt;i class=&quot;material-icons&quot;&gt;supervised_user_circle&lt;/i&gt;
+      &lt;/a&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+        &lt;a routerLink=&quot;posts&quot;&gt;
+          &lt;i class=&quot;material-icons&quot;&gt;message&lt;/i&gt;
+        &lt;/a&gt;
+      &lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;
 </code>
 </pre>
 
@@ -47,9 +47,9 @@
 
 </pre>
 <code>
-&ltlink href="https://fonts.googleapis.com/icon?family=Material+Icons"
-      rel="stylesheet"&gt
-&ltlink href="https://fonts.googleapis.com/css?family=Montserrat:300,700" rel="stylesheet"&gt
+&lt;link href=&quot;https://fonts.googleapis.com/icon?family=Material+Icons&quot;
+      rel=&quot;stylesheet&quot;&gt;
+&lt;link href=&quot;https://fonts.googleapis.com/css?family=Montserrat:300,700&quot; rel=&quot;stylesheet&quot;&gt;
 </code>
 </pre>
 
