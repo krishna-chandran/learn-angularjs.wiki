@@ -45,7 +45,7 @@
 
    Add below lines inside head tag
 
-</pre>
+<pre>
 <code>
 &lt;link href=&quot;https://fonts.googleapis.com/icon?family=Material+Icons&quot;
       rel=&quot;stylesheet&quot;&gt;
