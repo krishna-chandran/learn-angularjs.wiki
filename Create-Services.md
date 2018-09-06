@@ -20,10 +20,10 @@ constructor(private http: HttpClient) { }
 3. app.modules.ts
 <pre>
 <code>
-import { HttpClientModule } from '@angular/common/http';  // <-Add here
+import { HttpClientModule } from '@angular/common/http';  // &lt;-Add here
 @NgModule({
   imports: [
-     HttpClientModule,  // <-Add here
+     HttpClientModule,  // &lt;-Add here
   ]
 })
 <code>
@@ -56,17 +56,17 @@ export class UsersComponent implements OnInit {
 
 <pre>
 <code>
-<h1>Users</h1>
+&lt;h1&gt;Users&lt;/h1&gt;
 
-<ul>
-  <li *ngFor="let user of users$">
-    <a routerLink="/details/{{user.id}}">{{ user.name }}</a>
+&lt;ul&gt;
+  &lt;li *ngFor=&quot;let user of users$&quot;&gt;
+    &lt;a routerLink=&quot;/details/{{user.id}}&quot;&gt;{{ user.name }}&lt;/a&gt;
 
-    <ul>
-      <li>{{ user.email }}</li>
-      <li><a href="http://{{ user.website }}">{{ user.website }}</a></li>
-    </ul>
-  </li>
-</ul>
+    &lt;ul&gt;
+      &lt;li&gt;{{ user.email }}&lt;/li&gt;
+      &lt;li&gt;&lt;a href=&quot;http://{{ user.website }}&quot;&gt;{{ user.website }}&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
 </code>
-<pre>
+</pre>
