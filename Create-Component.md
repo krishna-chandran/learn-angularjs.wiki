@@ -1,11 +1,14 @@
-1. ng generate component sidebar
+1. To Create component, run this command
+<pre><code>
+   ng generate component sidebar
    ng generate component post
    ng generate component details
    ng generate component users
-
+</code></pre>
 2. app.component.html
 
    Remove all and add the below lines.
+<pre>
 <code>
 <div id="container">
   <app-sidebar></app-sidebar>
@@ -15,9 +18,11 @@
   </div>
 </div>
 </code>
+</pre>
 
 3. sidebar.component.html
 
+<pre>
 <code>
 <nav>
   <ul>
@@ -34,20 +39,23 @@
   </ul>
 </nav>
 </code>
+</pre>
 
 4. index.html
 
    Add below lines inside head tag
 
+</pre>
 <code>
 <link href="https://fonts.googleapis.com/icon?family=Material+Icons"
       rel="stylesheet">
 <link href="https://fonts.googleapis.com/css?family=Montserrat:300,700" rel="stylesheet">
 </code>
+</pre>
 
 5. style.css
 
-<code>
+<pre><code>
 body {
      margin: 0;
      background: #F2F2F2;
@@ -97,6 +105,7 @@ body {
     }
 }
 </code>
+</pre>
 
 6. routing.module.ts
 
