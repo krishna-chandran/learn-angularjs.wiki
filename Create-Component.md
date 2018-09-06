@@ -6,7 +6,7 @@
 2. app.component.html
 
    Remove all and add the below lines.
-
+<code>
 <div id="container">
   <app-sidebar></app-sidebar>
 
@@ -14,9 +14,11 @@
     <router-outlet></router-outlet>
   </div>
 </div>
+</code>
 
 3. sidebar.component.html
 
+<code>
 <nav>
   <ul>
     <li>
@@ -31,17 +33,21 @@
       </li>
   </ul>
 </nav>
+</code>
 
 4. index.html
 
    Add below lines inside head tag
 
+<code>
 <link href="https://fonts.googleapis.com/icon?family=Material+Icons"
       rel="stylesheet">
 <link href="https://fonts.googleapis.com/css?family=Montserrat:300,700" rel="stylesheet">
+</code>
 
 5. style.css
 
+<code>
 body {
      margin: 0;
      background: #F2F2F2;
@@ -90,9 +96,11 @@ body {
         }
     }
 }
+</code>
 
 6. routing.module.ts
 
+<code>
 import { NgModule } from '@angular/core';
 import { Routes, RouterModule } from '@angular/router';
 import { UsersComponent } from './users/users.component';
@@ -113,6 +121,7 @@ const routes: Routes = [
     component: PostsComponent
   },
 ];
+</code>
 
 Now navigation should work!
 
