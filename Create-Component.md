@@ -10,13 +10,13 @@
    Remove all and add the below lines.
 <pre>
 <code>
-<div id="container">
-  <app-sidebar></app-sidebar>
+&ltdiv id="container"&gt
+  &ltapp-sidebar&gt&lt/app-sidebar&gt
 
-  <div id="content">
-    <router-outlet></router-outlet>
-  </div>
-</div>
+  &ltdiv id="content"&gt
+    &ltrouter-outlet&gt&lt/router-outlet&gt
+  &lt/div&gt
+&lt/div&gt
 </code>
 </pre>
 
@@ -24,20 +24,20 @@
 
 <pre>
 <code>
-<nav>
-  <ul>
-    <li>
-      <a routerLink="">
-        <i class="material-icons">supervised_user_circle</i>
-      </a>
-    </li>
-    <li>
-        <a routerLink="posts">
-          <i class="material-icons">message</i>
-        </a>
-      </li>
-  </ul>
-</nav>
+&ltnav&gt
+  &ltul&gt
+    &ltli&gt
+      &lta routerLink=""&gt
+        &lti class="material-icons"&gtsupervised_user_circle&lt/i&gt
+      &lt/a&gt
+    &lt/li&gt
+    &ltli&gt
+        &lta routerLink="posts"&gt
+          &lti class="material-icons"&gtmessage&lt/i&gt
+        &lt/a&gt
+      &lt/li&gt
+  &lt/ul&gt
+&lt/nav&gt
 </code>
 </pre>
 
@@ -47,9 +47,9 @@
 
 </pre>
 <code>
-<link href="https://fonts.googleapis.com/icon?family=Material+Icons"
-      rel="stylesheet">
-<link href="https://fonts.googleapis.com/css?family=Montserrat:300,700" rel="stylesheet">
+&ltlink href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"&gt
+&ltlink href="https://fonts.googleapis.com/css?family=Montserrat:300,700" rel="stylesheet"&gt
 </code>
 </pre>
 
