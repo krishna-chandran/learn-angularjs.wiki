@@ -100,7 +100,7 @@ body {
 
 6. routing.module.ts
 
-<code>
+<pre><code>
 import { NgModule } from '@angular/core';
 import { Routes, RouterModule } from '@angular/router';
 import { UsersComponent } from './users/users.component';
@@ -122,7 +122,7 @@ const routes: Routes = [
   },
 ];
 </code>
-
+</pre>
 Now navigation should work!
 
 
