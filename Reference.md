@@ -1,0 +1,1 @@
+<pre><code>https://angularfirebase.com/lessons/angular-components-basics-top-ten/#2-How-to-Load-Components</code></pre>
