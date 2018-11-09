@@ -41,7 +41,35 @@
 </code>
 </pre>
 
-4. index.html
+4. sidebar.component.scss
+<pre><code>
+nav {
+    background: #2D2E2E;
+    height: 100%;
+
+    ul {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+
+        li {
+
+            a {
+                color: #fff;
+                padding: 20px;
+                display: block;
+            }
+
+            .activated {
+                background-color: #00a8ff;
+            }
+        }
+    }
+    
+}
+</code>
+</pre>
+5. index.html
 
    Add below lines inside head tag
 
@@ -53,7 +81,7 @@
 </code>
 </pre>
 
-5. style.css
+6. style.css
 
 <pre><code>
 body {
@@ -107,7 +135,7 @@ body {
 </code>
 </pre>
 
-6. routing.module.ts
+7. routing.module.ts
 
 <pre><code>
 import { UsersComponent } from './users/users.component';
